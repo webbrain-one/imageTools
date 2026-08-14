@@ -1,3 +1,5 @@
+
+
 # imageTools
 
 批量导入/导出主机上的docker images
@@ -7,6 +9,8 @@
 ```python
 python dockersave.py
 ```
+
+注：脚本默认仅导出镜像名以 `ufleet` 开头的镜像。如需导出其他镜像，请自行修改 `dockersave.py` 中的正则表达式。
 
 ## 导入镜像
 
